@@ -1,0 +1,75 @@
+! name: Finance General
+! description: Wire services, analyst platforms, data providers boosted. Content farms discarded.
+! public: false
+! author: secret-project
+
+! === Tier 1 — Wire Services (boost=10) ===
+$boost=10,site=reuters.com
+$boost=10,site=bloomberg.com
+$boost=10,site=ft.com
+$boost=10,site=wsj.com
+$boost=10,site=apnews.com
+$boost=9,site=cnbc.com
+$boost=9,site=marketwatch.com
+$boost=9,site=economist.com
+$boost=8,site=businessinsider.com
+
+! === Tier 2 — Analyst Platforms (boost=7-8) ===
+$boost=8,site=seekingalpha.com
+$boost=8,site=morningstar.com
+$boost=8,site=barrons.com
+$boost=7,site=fool.com
+$boost=7,site=investopedia.com
+$boost=7,site=valueline.com
+$boost=6,site=thestreet.com
+
+! === Tier 3 — Financial Data & Screeners (boost=5-6) ===
+$boost=6,site=finviz.com
+$boost=6,site=stockanalysis.com
+$boost=6,site=macrotrends.net
+$boost=6,site=tradingview.com
+$boost=6,site=koyfin.com
+$boost=6,site=tikr.com
+$boost=5,site=simplywall.st
+$boost=5,site=barchart.com
+$boost=5,site=whalewisdom.com
+$boost=5,site=openinsider.com
+$boost=5,site=unusualwhales.com
+$boost=5,site=stratosphere.io
+$boost=5,site=businessquant.com
+$boost=5,site=gurufocus.com
+
+! === Tier 4 — SEC / Regulatory (boost=8-9) ===
+$boost=9,site=sec.gov
+$boost=9,site=efts.sec.gov
+$boost=8,site=fred.stlouisfed.org
+$boost=7,site=finra.org
+
+! === Downrank — Social Noise ===
+$downrank=6,site=reddit.com
+$downrank=6,site=quora.com
+$downrank=5,site=twitter.com
+$downrank=5,site=x.com
+$downrank=4,site=medium.com
+$downrank=4,site=linkedin.com
+$downrank=6,site=stocktwits.com
+
+! === Discard — Content Farms & SEO Spam ===
+$discard,site=wallstreetmojo.com
+$discard,site=corporatefinanceinstitute.com
+$discard,site=guru99.com
+$discard,site=investorplace.com
+$discard,site=smartasset.com
+$discard,site=nerdwallet.com
+$discard,site=bankrate.com
+$discard,site=creditkarma.com
+$discard,site=stockmarket.guide
+$discard,site=6figuresinvesting.com
+$discard,site=profitableinvestingtips.com
+$discard,site=equitymaster.com
+$discard,site=moneysavingexpert.com
+$discard,site=magnifymoney.com
+$discard,site=moneyunder30.com
+$discard,site=doughroller.net
+$discard,site=thebalancemoney.com
+$discard,site=gobankingrates.com

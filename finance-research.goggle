@@ -1,0 +1,64 @@
+! name: Finance Research
+! description: Independent analysts, substacks, broker research boosted. Social downranked but kept for contrarian signal.
+! public: false
+! author: secret-project
+
+! === Wire Services (boost=10) — always present ===
+$boost=10,site=reuters.com
+$boost=10,site=bloomberg.com
+$boost=9,site=cnbc.com
+$boost=9,site=marketwatch.com
+
+! === Independent Blogs & Substacks (boost=3-5) ===
+$boost=5,site=aswathdamodaran.blogspot.com
+$boost=5,site=thediff.co
+$boost=5,site=netinterest.co
+$boost=5,site=stratechery.com
+$boost=4,site=yetanothervalueblog.com
+$boost=4,site=compoundingquality.net
+$boost=4,site=acquirersmultiple.com
+$boost=4,site=safalniveshak.com
+$boost=4,site=fs.blog
+$boost=4,site=collaborativefund.com
+$boost=4,site=overlookedalpha.com
+$boost=4,site=ideafarm.com
+$boost=3,site=capitalistexploits.at
+$boost=3,site=minesafety.substack.com
+
+! === Broker Research (public portions) (boost=4-5) ===
+$boost=5,site=goldmansachs.com
+$boost=5,site=jpmorgan.com
+$boost=5,site=morganstanley.com
+$boost=5,site=blackrock.com
+$boost=5,site=pimco.com
+$boost=4,site=vanguard.com
+$boost=4,site=fidelity.com
+$boost=4,site=schwab.com
+$boost=4,site=ubs.com
+
+! === Analyst Platforms ===
+$boost=8,site=seekingalpha.com
+$boost=7,site=morningstar.com
+$boost=6,site=finviz.com
+$boost=6,site=tradingview.com
+$boost=5,site=unusualwhales.com
+
+! === Social — Downrank but keep (contrarian signal value) ===
+$downrank=3,site=reddit.com
+$downrank=4,site=quora.com
+$downrank=3,site=twitter.com
+$downrank=3,site=x.com
+$downrank=2,site=medium.com
+$downrank=5,site=stocktwits.com
+
+! === Discard — Content Farms ===
+$discard,site=wallstreetmojo.com
+$discard,site=corporatefinanceinstitute.com
+$discard,site=guru99.com
+$discard,site=investorplace.com
+$discard,site=smartasset.com
+$discard,site=nerdwallet.com
+$discard,site=bankrate.com
+$discard,site=thebalancemoney.com
+$discard,site=gobankingrates.com
+$discard,site=equitymaster.com

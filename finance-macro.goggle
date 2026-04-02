@@ -1,0 +1,76 @@
+! name: Finance Macro
+! description: Government data, academic research, international press boosted for macro analysis.
+! public: false
+! author: secret-project
+
+! === Wire Services (boost=10) ===
+$boost=10,site=reuters.com
+$boost=10,site=bloomberg.com
+$boost=10,site=ft.com
+$boost=10,site=wsj.com
+$boost=10,site=apnews.com
+$boost=9,site=cnbc.com
+
+! === Government & Regulatory Data (boost=8-9) ===
+$boost=9,site=federalreserve.gov
+$boost=9,site=fred.stlouisfed.org
+$boost=9,site=sec.gov
+$boost=8,site=bls.gov
+$boost=8,site=bea.gov
+$boost=8,site=treasury.gov
+$boost=7,site=cbo.gov
+$boost=7,site=cftc.gov
+$boost=7,site=investor.gov
+$boost=6,site=census.gov
+$boost=6,site=fdic.gov
+
+! === Academic & Research (boost=6-7) ===
+$boost=7,site=nber.org
+$boost=7,site=ssrn.com
+$boost=7,site=bis.org
+$boost=7,site=ecb.europa.eu
+$boost=7,site=aqr.com
+$boost=7,site=oaktreecapital.com
+$boost=6,site=arxiv.org
+$boost=6,site=imf.org
+$boost=6,site=worldbank.org
+$boost=6,site=oecd.org
+$boost=6,site=brookings.edu
+$boost=6,site=piie.com
+$boost=6,site=voxeu.org
+$boost=6,site=bridgewater.com
+
+! === International (boost=5-8) ===
+$boost=8,site=asia.nikkei.com
+$boost=8,site=theguardian.com
+$boost=6,site=economictimes.indiatimes.com
+$boost=6,site=business-standard.com
+$boost=6,site=scmp.com
+$boost=6,site=handelsblatt.com
+$boost=5,site=lesechos.fr
+$boost=5,site=thinknum.com
+
+! === Quality Analysis ===
+$boost=8,site=alphaville.ft.com
+$boost=7,site=morningstar.com
+$boost=6,site=pensions-investments.com
+$boost=6,site=institutionalinvestor.com
+$boost=6,site=kiplinger.com
+
+! === Downrank — Social Noise ===
+$downrank=6,site=reddit.com
+$downrank=6,site=quora.com
+$downrank=5,site=twitter.com
+$downrank=5,site=x.com
+$downrank=4,site=medium.com
+
+! === Discard — Content Farms ===
+$discard,site=wallstreetmojo.com
+$discard,site=corporatefinanceinstitute.com
+$discard,site=guru99.com
+$discard,site=investorplace.com
+$discard,site=smartasset.com
+$discard,site=nerdwallet.com
+$discard,site=bankrate.com
+$discard,site=thebalancemoney.com
+$discard,site=gobankingrates.com
